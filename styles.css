@@ -14,15 +14,16 @@
 *{box-sizing:border-box}
 html{font-size:18px}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;line-height:1.65}
-h1,h2,.brand strong{font-family:"Bodoni 72","Bodoni Moda",Didot,"Iowan Old Style",Georgia,serif;font-weight:normal}
+h1,h2{font-family:"Bodoni 72","Bodoni Moda",Didot,"Iowan Old Style",Georgia,serif;font-weight:normal}
 a{color:var(--terracotta)}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 .wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
 header.site{background:var(--cream);border-bottom:3px double var(--navy)}
 header.site .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.75rem;padding-top:.6rem;padding-bottom:.6rem}
 .brand{display:flex;align-items:center;gap:.8rem;text-decoration:none;color:var(--navy);line-height:1.2}
 .brand img{width:56px;height:56px}
-.brand strong{display:block;font-size:1.2rem;letter-spacing:.03em}
+/* Matches the lettering in the logo (Iowan Old Style Black, from the brand kit) */
+.brand strong{display:block;font-family:"Iowan Old Style","Crimson Pro",Georgia,serif;font-weight:900;text-transform:uppercase;letter-spacing:.05em;font-size:1rem;color:var(--ink)}
 .brand span{font-size:.78rem;color:var(--terracotta);font-style:italic}
 nav a{margin-left:1.25rem;text-decoration:none;color:var(--navy);font-size:.92rem}
 nav a[aria-current]{color:var(--terracotta);border-bottom:2px solid var(--terracotta)}
@@ -45,7 +46,7 @@ h3{font-size:1.15rem;color:var(--navy);margin:1.5rem 0 .4rem}
 .card h3{margin-top:0}
 .label{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--terracotta);margin:0 0 .3rem}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
-.split img{border:1px solid var(--rule)}
+.split img{border:1px solid var(--rule);width:100%;max-height:34rem;object-fit:cover;object-position:center 30%}
 .faculty{display:grid;gap:2rem;margin-top:1.5rem}
 .person{display:grid;grid-template-columns:12rem 1fr;gap:1.75rem;background:#fff;border:1px solid var(--rule);padding:1.5rem}
 .person img{width:12rem;height:14rem;object-fit:cover;object-position:center 20%}
