@@ -3,41 +3,51 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Intensives | The Institute for Clinical Ayurveda</title>
-<meta name="description" content="Continuing-education intensives in classical Ayurveda for practitioners, taught by Indian Ayurvedic physicians.">
-<link rel="icon" type="image/png" href="/images/favicon.png">
+<title>Intensives</title>
+<meta name="description" content="Upcoming intensives from the Institute for Clinical Ayurveda, beginning with Introduction to Sanskrit, Level 1.">
+<link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz@6..96&family=Crimson+Pro:wght@900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz@6..96&family=Crimson+Pro:wght@900&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+:root{color-scheme:light}
+.item{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);background:#fff;border:1px solid var(--rule);margin-top:1.75rem}
+.item .side{background:var(--navy);color:#e7dccd;padding:1.75rem 1.5rem;display:flex;flex-direction:column;justify-content:center;text-align:center}
+.item .side b{font:400 2.7rem/1.35 "Tiro Devanagari Sanskrit","Noto Serif Devanagari",serif;color:var(--saffron)}
+.item .body{padding:1.75rem}
+.item h3{font-size:1.5rem;margin:0 0 .5rem}.item h3 a{color:var(--navy);text-decoration:none}.item h3 a:hover{text-decoration:underline}
+.item ul{list-style:none;display:flex;flex-wrap:wrap;gap:.2rem 1.75rem;padding:0;margin:0 0 1.25rem;color:var(--muted)}
+.item p{margin:0 0 1rem}
+@media(max-width:720px){.item{grid-template-columns:minmax(0,1fr)}}
+</style>
 </head>
 <body>
 <header class="site"><div class="wrap">
-<a class="brand" href="/"><img src="/images/logo-small.png" alt="" width="56" height="56"><span><strong>The Institute for Clinical Ayurveda</strong><span>Classical texts. Clinical method.</span></span></a>
+<a class="brand" href="/"><img src="images/logo-small.png" alt="" width="56" height="56"><span><strong>The Institute for Clinical Ayurveda</strong><span>Classical texts. Clinical method.</span></span></a>
 <nav><a href="/">Home</a><a href="/about">Faculty</a><a href="/intensives" aria-current="page">Intensives</a><a href="/contact">Contact</a></nav>
 </div></header>
-<img class="banner" src="/images/banner.jpg" alt="The I.C.A." width="1536" height="396">
+<img class="banner" src="images/banner.jpg" alt="The I.C.A." width="1536" height="396">
 <section><div class="wrap">
 <h2>Intensives</h2>
-<p class="lead">Each intensive takes one subject that US programs touch only lightly and teaches it from the classical texts to the point of clinical use.</p>
-<div class="grid">
-<div class="card"><p class="label">Who it is for</p><p>Graduates of US Ayurveda programs and NAMA board-certified practitioners who want the classical depth their training left out.</p></div>
-<div class="card"><p class="label">Format</p><p>About fifteen hours of instruction. Recorded lessons each week, followed by a live session with the faculty on that week&rsquo;s material. Fully online.</p></div>
-<div class="card"><p class="label">Credit</p><p>We plan to offer each intensive for NAMA PACE continuing-education credit (one credit per hour of instruction). Every participant receives a certificate of completion.</p></div>
-</div>
-</div></section>
+<p class="lead">Each intensive takes one subject and studies it in depth, with recorded lessons and live sessions each week. Fully online.</p>
 
-<section><div class="wrap">
-<h2>The first intensive</h2>
-<p class="lead">In preparation. The subject, dates and fee will be announced to our mailing list before anywhere else.</p>
-<h3>Get notified about the first intensive</h3>
-<form class="signup" action="https://app.kit.com/forms/10340587/subscriptions" method="post">
-<label class="visually-hidden" for="int-name">First name</label><input id="int-name" name="fields[first_name]" type="text" autocomplete="given-name" placeholder="First name">
-<label class="visually-hidden" for="int-email">Email address</label><input id="int-email" name="email_address" type="email" autocomplete="email" placeholder="Email address" required>
-<button class="btn" type="submit">Notify me</button>
-</form>
-<p class="signup-status" role="status" aria-live="polite"></p>
-<p class="note">Occasional announcements about our intensives, nothing else. Unsubscribe at any time. See our <a href="/privacy-policy">Privacy Policy</a>.</p>
+<article class="item">
+<div class="side"><b lang="sa">संस्कृतम्</b><span>Starts February 28</span></div>
+<div class="body">
+<h3><a href="/sanskrit">Introduction to Sanskrit, Level 1</a></h3>
+<p>Learn to read, write and pronounce Sanskrit. For beginners studying Ayurveda, yoga or Jyotish. Taught by Amarnath Matthews.</p>
+<ul><li>Eight weeks</li><li>Weekly live session, two times to choose from</li><li>Founding tuition $297</li></ul>
+<a class="btn" href="/sanskrit">See the Sanskrit intensive</a>
+</div></article>
+
+<article class="item">
+<div class="side"><span>In preparation</span></div>
+<div class="body">
+<h3>Clinical intensives for practitioners</h3>
+<p>For graduates of US Ayurveda programs and NAMA board-certified practitioners. Each one takes a subject from the classical texts to the point of clinical use, taught by physicians trained in India.</p>
+<p style="margin:0">Subjects, dates and fees will be announced to our mailing list first. <a href="/sanskrit#join">Join the list</a></p>
+</div></article>
 </div></section>
 
 <section><div class="wrap">
@@ -49,12 +59,10 @@
 <h2>Scope of practice</h2>
 <p class="note">Ayurveda is not a licensed health profession in most US states. Completing a course with the Institute does not make anyone a licensed physician or entitle them to diagnose or treat disease in a way reserved for licensed providers. Each graduate is responsible for practising within the laws of their own state.</p>
 </div></section>
-
 <footer class="site"><div class="wrap cols">
 <div><strong>The Institute for Clinical Ayurveda LLC</strong><br>800 N King Street, Suite 304-1409<br>Wilmington, DE 19801, United States</div>
-<div><a href="mailto:info@theicayurveda.com">info@theicayurveda.com</a><br><a href="tel:+15302705056">(530) 270-5056</a><br><a href="https://www.instagram.com/theicayurveda/">Instagram</a> · <a href="https://www.facebook.com/theicayurveda/">Facebook</a></div>
-<div>Ayurveda education is not medical licensure.<br>See <a href="/intensives#scope">scope of practice</a>.<br><a href="/privacy-policy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/refund-policy">Refunds</a><br>&copy; 2026 The Institute for Clinical Ayurveda</div>
+<div><a href="mailto:info@theicayurveda.com">info@theicayurveda.com</a><br><a href="tel:+15302705056">(530) 270-5056</a></div>
+<div>Ayurveda education is not medical licensure.<br>See <a href="/intensives#scope">scope of practice</a>.<br><a href="/privacy-policy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/refund-policy">Refunds</a><br>&copy; 2027 The Institute for Clinical Ayurveda</div>
 </div></footer>
-<script src="/signup.js" defer></script>
 </body>
 </html>
