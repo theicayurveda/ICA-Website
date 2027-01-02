@@ -68,3 +68,12 @@ footer.site strong{color:var(--cream)}
   nav a{margin:0 1rem 0 0}
   ul.texts{columns:1}
 }
+.legal{max-width:46rem}
+.legal ul{padding-left:1.2rem}
+.legal li{margin-bottom:.5rem}
+.signup{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.5rem 0 .75rem;max-width:44rem}
+.signup input{flex:1 1 12rem;padding:.7rem .9rem;font:inherit;font-size:.95rem;border:1px solid var(--rule);border-radius:2px;background:#fff;color:var(--ink)}
+.signup input:focus{outline:2px solid var(--saffron);outline-offset:1px}
+.signup button{border:0;cursor:pointer;font-family:inherit}
+.signup-status{font-size:.95rem;color:var(--navy);min-height:1.2em}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
